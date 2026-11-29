@@ -172,7 +172,7 @@ export function ServicesHero() {
         style={{ minHeight: `calc(100vh - ${NAV_H}px)`, paddingTop: NAV_H }}
       >
         <Image 
-          src="/services-hero.png" 
+          src="/services-hero.webp" 
           alt="Digital Services" 
           fill 
           className="object-cover opacity-40 mix-blend-screen"

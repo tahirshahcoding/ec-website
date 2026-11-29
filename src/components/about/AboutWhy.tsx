@@ -71,7 +71,7 @@ export function AboutWhy() {
                 className="mt-10 relative aspect-[4/3] w-full overflow-hidden rounded-[24px] bg-[#F8FAFC] border border-[#E2E8F0] shadow-sm flex items-center justify-center"
               >
                 <Image
-                  src="/cube.png"
+                  src="/cube.webp"
                   alt="EagleNest capabilities"
                   fill
                   className="object-cover"

@@ -81,7 +81,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-4">
             <Link href="/" className="inline-flex items-center gap-2">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="EagleNest Creations"
                 width={26}
                 height={26}

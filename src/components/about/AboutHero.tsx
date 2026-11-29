@@ -187,7 +187,7 @@ function AboutScene() {
             <div className="absolute inset-0 flex items-center justify-center" aria-hidden>
               <div className="flex h-28 w-28 items-center justify-center rounded-[28px] bg-white p-4 shadow-[0_24px_80px_rgba(15,23,42,0.14)] ring-1 ring-[#D2D8F0] sm:h-32 sm:w-32">
                 <Image
-                  src="/logo.png"
+                  src="/logo.webp"
                   alt="EagleNest Creations Logo"
                   width={96}
                   height={96}
