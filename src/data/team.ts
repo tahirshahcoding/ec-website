@@ -16,10 +16,6 @@ export const teamMembers: TeamMember[] = [
       "Business Development",
       "UI/UX Direction",
     ],
-    socials: {
-      linkedin: "#",
-      twitter: "#",
-    },
   },
   {
     id: "majeedullah",
@@ -36,10 +32,6 @@ export const teamMembers: TeamMember[] = [
       "API Development",
       "Cloud Integration",
     ],
-    socials: {
-      linkedin: "#",
-      github: "#",
-    },
   },
   {
     id: "noor-ullah",
@@ -48,10 +40,6 @@ export const teamMembers: TeamMember[] = [
     bio: "Specializes in modern web development with Next.js and Python while building intelligent AI and machine learning solutions for scalable backend systems and AI-powered applications.",
     avatar: "/noorullah.webp",
     skills: ["Next.js", "Python", "Artificial Intelligence", "Machine Learning", "REST APIs", "Database Design"],
-    socials: {
-      linkedin: "#",
-      github: "#",
-    },
   },
   {
     id: "saqib",
@@ -60,10 +48,6 @@ export const teamMembers: TeamMember[] = [
     bio: "Builds responsive, modern, high-performance interfaces while integrating AI-powered features — combining clean design with intelligent functionality for intuitive user experiences.",
     avatar: "/muhammadsaqib.webp",
     skills: ["Frontend Development", "React", "Next.js", "Artificial Intelligence", "Machine Learning", "UI Development"],
-    socials: {
-      linkedin: "#",
-      twitter: "#",
-    },
   },
 ];
 

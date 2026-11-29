@@ -152,7 +152,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Power consumption forecasting for grid planning",
     description:
       "An ML forecasting system trained on 20 years of hourly electricity data to predict energy demand and optimize grid planning.",
-    heroImage: img("photo-1518837695005-2083093ee35b"),
+    heroImage: "/smart-grid-optimization-1600w.webp",
     gallery: [
       img("photo-1473341304170-971dccb5ac1e", 1200),
       img("photo-1466611653911-95081537e5b7", 1200),
@@ -235,7 +235,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "A modern website for a growing school",
     description:
       "A clear, responsive educational website with admission information, academic programs, and CMS-powered updates.",
-    heroImage: img("photo-1580582932707-520aed937b7b"),
+    heroImage: "/habit-builder-school-1600w.webp",
     gallery: [
       img("photo-1503676260728-1c00da094a0b", 1200),
       img("photo-1577896851231-70ef18881754", 1200),
@@ -316,7 +316,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Complete legal practice management platform",
     description:
       "A practice management platform with case, client, hearing, document, and billing workflows — plus separate admin and client portals.",
-    heroImage: img("photo-1589829545856-d10d557cf95f"),
+    heroImage: "/law-firm-management-system-1600w.webp",
     gallery: [
       img("photo-1505664194779-8beaceb93744", 1200),
       img("photo-1450101499163-c8848c66ca85", 1200),
@@ -400,7 +400,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Premium restaurant website",
     description:
       "A mobile-first restaurant website focused on menu, ambience, and reservations with smooth, premium interactions.",
-    heroImage: img("photo-1517248135467-4c7edcad34c4"),
+    heroImage: "/salman-restaurant-1600w.webp",
     gallery: [
       img("photo-1414235077428-338989a2e8c0", 1200),
       img("photo-1555396273-367ea4eb4db5", 1200),
@@ -478,7 +478,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Enterprise retail & POS platform",
     description:
       "A complete retail platform for footwear businesses covering POS, inventory, sales, purchases, staff, finance, and reporting.",
-    heroImage: img("photo-1542291026-7eec264c27ff"),
+    heroImage: "/retail-shoes-management-1600w.webp",
     gallery: [
       img("photo-1595950653106-6c9ebd614d3a", 1200),
       img("photo-1560769629-975ec94e6a86", 1200),
@@ -570,7 +570,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Pharmacy management system",
     description:
       "An ERP-style system that automates pharmacy inventory, billing, purchases, suppliers, and expiry control.",
-    heroImage: img("photo-1587854692152-cbe660dbde88"),
+    heroImage: "/medistore-pharmacy-1600w.webp",
     gallery: [
       img("photo-1471864190281-a93a3070b6de", 1200),
       img("photo-1631549916768-4119b2e5f926", 1200),
@@ -651,7 +651,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Offline-first hotel management",
     description:
       "An offline-first hotel system covering guests, reservations, rooms, billing, housekeeping, and reports.",
-    heroImage: img("photo-1566073771259-6a8506099945"),
+    heroImage: "/hotel-management-system-1600w.webp",
     gallery: [
       img("photo-1445019980597-93fa8acb246c", 1200),
       img("photo-1582719508461-905c673771fd", 1200),
@@ -732,7 +732,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Clinical management for hospitals & clinics",
     description:
       "A comprehensive platform that digitizes patient registration, EMR, scheduling, lab records, prescriptions, and billing.",
-    heroImage: img("photo-1631217868264-e5b90bb7e133"),
+    heroImage: "/clinical-management-system-1600w.webp",
     gallery: [
       img("photo-1579684385127-1ef15d508118", 1200),
       img("photo-1586773860418-d37222d8fce3", 1200),
@@ -816,7 +816,7 @@ export const portfolioProjects: CaseStudy[] = [
     tagline: "Offline desktop POS & restaurant ERP",
     description:
       "A lightweight, offline-first desktop POS built with Tauri — kitchen orders, tables, billing, inventory, and thermal printing.",
-    heroImage: img("photo-1552566626-52f8b828add9"),
+    heroImage: "/restaurant-management-tauri-1600w.webp",
     gallery: [
       img("photo-1556742049-0cfed4f6a45d", 1200),
       img("photo-1517248135467-4c7edcad34c4", 1200),

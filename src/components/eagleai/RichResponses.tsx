@@ -182,11 +182,7 @@ export function LeadAction({
 }
 
 export function RagSources({
-  sources = [
-    { name: "Portfolio.md", url: "#" },
-    { name: "EagleAI.md", url: "#" },
-    { name: "Services.md", url: "#" },
-  ],
+  sources = [],
 }: {
   sources?: { name: string; url: string }[];
 }) {
